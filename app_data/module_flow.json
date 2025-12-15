@@ -1,0 +1,19 @@
+{
+  "rows": [
+    {
+      "type": "begin_template",
+      "name": "article_story",
+      "value": "article_story",
+      "exclude_from_translation": true
+    },
+    {
+      "name": "article_id",
+      "value": "@gen.id",
+      "exclude_from_translation": true
+    },
+    {
+      "type": "end_template",
+      "exclude_from_translation": true
+    }
+  ]
+}

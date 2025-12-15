@@ -1,0 +1,15 @@
+{
+  "flow_type": "template",
+  "flow_name": "home_screen",
+  "status": "draft",
+  "rows": [
+    {
+      "type": "begin_template",
+      "name": "home_screen",
+      "value": "home_screen_card"
+    },
+    {
+      "type": "end_template"
+    }
+  ]
+}
